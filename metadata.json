@@ -1,0 +1,6 @@
+{
+  "name": "Campus Memory",
+  "description": "Campus Memory OS – Institutional Knowledge Preservation & Transfer Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
